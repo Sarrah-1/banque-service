@@ -59,12 +59,11 @@ Le port 8083 remplace le port 8082 du sujet. La base étant en mémoire, les don
 
 Les captures proviennent de plusieurs sessions de test ; les identifiants et les soldes ne décrivent donc pas nécessairement un seul état de la base.
 
+<img width="884" height="353" alt="Capture d&#39;écran 2026-12-07 092635" src="https://github.com/user-attachments/assets/87b3c3b9-3b23-4984-8822-2e3d5e501657" />
 <img width="959" height="436" alt="Capture d&#39;écran 2026-12-07 091640" src="https://github.com/user-attachments/assets/73eb2c1f-d077-4764-9d53-e232d6764f90" />
 <img width="959" height="272" alt="Capture d&#39;écran 2026-12-07 092107" src="https://github.com/user-attachments/assets/a49c6b72-ec41-408b-840a-7678ad04f807" />
 <img width="695" height="208" alt="Capture d&#39;écran 2026-12-07 092144" src="https://github.com/user-attachments/assets/199cdbce-4558-4ca4-a162-63ec745aa5d8" />
 <img width="924" height="236" alt="Capture d&#39;écran 2026-12-07 092424" src="https://github.com/user-attachments/assets/7c0f0e21-422f-42cb-9330-8a14bf4357c4" />
-<img width="924" height="270" alt="Capture d&#39;écran 2026-12-07 092509" src="https://github.com/user-attachments/assets/68499857-1950-4925-8197-d76e2bd7678d" />
-<img width="884" height="353" alt="Capture d&#39;écran 2026-12-07 092635" src="https://github.com/user-attachments/assets/87b3c3b9-3b23-4984-8822-2e3d5e501657" />
 <img width="290" height="384" alt="Capture d&#39;écran 2026-12-07 090919" src="https://github.com/user-attachments/assets/e9580287-a07d-4a9b-8ef8-355356d1c8a7" />
 
 
