@@ -50,7 +50,6 @@ Ouvrir le dossier du projet contenant `pom.xml` dans IntelliJ IDEA, puis exécut
 ```
 
 - GraphiQL : http://localhost:8083/graphiql
-- API : http://localhost:8083/graphql
 - Console H2 : http://localhost:8083/h2-console
 - JDBC URL : `jdbc:h2:mem:banque` ; utilisateur `sa` ; mot de passe vide.
 
@@ -61,7 +60,6 @@ Le port 8083 remplace le port 8082 du sujet. La base étant en mémoire, les don
 Les captures proviennent de plusieurs sessions de test ; les identifiants et les soldes ne décrivent donc pas nécessairement un seul état de la base.
 <img width="959" height="436" alt="Capture d&#39;écran 2026-12-07 091640" src="https://github.com/user-attachments/assets/73eb2c1f-d077-4764-9d53-e232d6764f90" />
 <img width="959" height="272" alt="Capture d&#39;écran 2026-12-07 092107" src="https://github.com/user-attachments/assets/a49c6b72-ec41-408b-840a-7678ad04f807" />
-<img width="959" height="438" alt="Capture d&#39;écran 2026-12-07 092113" src="https://github.com/user-attachments/assets/ae7e1110-63ea-4fda-a2af-742ea7732215" />
 <img width="695" height="208" alt="Capture d&#39;écran 2026-12-07 092144" src="https://github.com/user-attachments/assets/199cdbce-4558-4ca4-a162-63ec745aa5d8" />
 <img width="693" height="233" alt="Capture d&#39;écran 2026-12-07 092158" src="https://github.com/user-attachments/assets/ba7cbda4-69a8-4bb6-84d3-01b5b9fbb21a" />
 <img width="884" height="254" alt="Capture d&#39;écran 2026-12-07 092245" src="https://github.com/user-attachments/assets/f2ba4b98-d8cb-43ba-854c-7df7df99d1ce" />
